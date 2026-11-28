@@ -10,8 +10,8 @@ Use Node.js 22.9 or newer, PostgreSQL with the `chat` database already created, 
 2. Apply the schema and insert two sample users with `psql`. Replace the example connection URL with the value from your environment.
 
    ```sh
-   psql "postgresql://postgres:vaibhav123@localhost:5432/chat" -v ON_ERROR_STOP=1 -f sql/schema.sql
-   psql "postgresql://postgres:vaibhav123@localhost:5432/chat" -v ON_ERROR_STOP=1 -c "INSERT INTO users (id) VALUES ('00000000-0000-4000-8000-000000000001'), ('00000000-0000-4000-8000-000000000002') ON CONFLICT DO NOTHING;"
+   psql "postgresql://postgres:postgres@localhost:5432/chat" -v ON_ERROR_STOP=1 -f sql/schema.sql
+   psql "postgresql://postgres:postgres@localhost:5432/chat" -v ON_ERROR_STOP=1 -c "INSERT INTO users (id) VALUES ('00000000-0000-4000-8000-000000000001'), ('00000000-0000-4000-8000-000000000002') ON CONFLICT DO NOTHING;"
    ```
 
 3. Start the emulator in a separate terminal using the Firebase CLI and Java. Use the same project ID in both terminals.
